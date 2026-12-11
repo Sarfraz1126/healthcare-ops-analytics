@@ -71,7 +71,8 @@ Finding these was a large part of the work, and each one would have silently dis
 
 ## Data
 
-- **Source:** [Synthea](https://synthetichealth.github.io/synthea/), a synthetic (computer-generated) patient record generator. 1,000 patients, Massachusetts. **No real patient data.**
+- **Source:** [Synthea](https://synthetichealth.github.io/synthea/), I used synthetic patient data from Synthea (1,163 simulated patients, 1,000 living and 163 who died during the simulation; no real people), loaded it into PostgreSQL with Python, and did the analysis in SQL. A Power BI dashboard is in progress.
+
 - **Privacy:** names, addresses, SSN, passport and driver's licence numbers are dropped at load time, so all analysis runs on pseudonymised patient IDs, as it would under GDPR with real health data.
 - **Currency:** Synthea models the US healthcare system, so all costs are in **US dollars**.
 - **Tables used:** `patients`, `encounters`, `conditions`, `imaging_studies`, `organizations`, `providers`, `payers`.
